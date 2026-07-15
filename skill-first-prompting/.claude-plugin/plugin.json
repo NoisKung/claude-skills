@@ -1,0 +1,15 @@
+{
+  "name": "skill-first-prompting",
+  "version": "0.1.0",
+  "description": "Apply the four rules of effective Claude Code prompting: prompt skills not Claude, layer skills beyond prompts, build composable skills, and make skills smarter every session. Includes /skillify to turn repetitive prompts into skills and /skill-tuneup to improve existing ones.",
+  "author": {
+    "name": "supakit-s",
+    "email": "supakit021@gmail.com"
+  },
+  "keywords": [
+    "skills",
+    "prompting",
+    "workflow",
+    "productivity"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "claude-skills",
+  "description": "Personal marketplace of Claude Code plugins by supakit-s. Currently ships skill-first-prompting: the four rules of prompting Claude Code as working skills.",
+  "owner": {
+    "name": "supakit-s",
+    "email": "supakit021@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "skill-first-prompting",
+      "source": "./skill-first-prompting",
+      "description": "Apply the four rules of effective Claude Code prompting: prompt skills not Claude, layer skills beyond prompts, build composable skills, and make skills smarter every session. Includes /skillify and /skill-tuneup.",
+      "version": "0.1.0",
+      "author": {
+        "name": "supakit-s"
+      },
+      "keywords": [
+        "skills",
+        "prompting",
+        "workflow",
+        "productivity"
+      ]
+    }
+  ]
+}
